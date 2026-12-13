@@ -1,0 +1,1 @@
+PASS: JavaScript syntax checks (shared UI, graph layout, offline entry)

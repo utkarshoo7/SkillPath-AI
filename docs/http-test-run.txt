@@ -1,0 +1,11 @@
+PASS — live Uvicorn HTTP health endpoint
+PASS — HTML, application source and offline React bundle served
+PASS — account registered
+PASS — personalized roadmap, 42 hours / 3 weeks, six gap topics
+PASS — generic graph reused without sharing learner progress
+PASS — locked prerequisite enforced by backend
+PASS — dependent topics unlocked
+PASS — learning activity and weekly time saved
+PASS — complete roadmap persisted at 100%
+PASS — sign out
+HTTP smoke test completed successfully; no live LLM provider call was made.

@@ -1,11 +1,9 @@
 # SkillPath AI
-
-> Repository initialization: documentation is available; the full source package has not yet been pushed.
 ## An AI-Based Personalized Learning Roadmap Generator
 
 SkillPath AI converts a learning goal into a personalized, hierarchical, prerequisite-aware curriculum. It includes an interactive graph, skill-gap classifications, resources, completion tracking, study history and transparent rule-based adaptation.
 
-**Project team:** Utkarsh Chougule , Mohak Sahare , Harshal Surwase , Neha Patil . Guide: Mr. Chirag V. Patekar. Batch B3, T.Y. B.Tech AI & DS.
+**Project team:** Utkarsh Chougule, Mohak Sahare, Harshal Surwase, Neha Patil. Guide: Mr. Chirag V. Patekar. Batch B3, T.Y. B.Tech AI & DS.
 
 ## Read this first
 
